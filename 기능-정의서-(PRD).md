@@ -24,6 +24,11 @@
 ---
 
 ## 📚 기능 명세서 목록
+ 
+### ℹ️ 개요
+- 기능 명세서는 [devlink-docs](https://github.com/devlink-community/devlink-docs/blob/main/README.md) 레포지토리로 관리하고 있습니다.
+- 각 역할 담당자가 수정 사항이 있을 경우 수정 가능합니다.
+
 
 
 ### 🔐 인증

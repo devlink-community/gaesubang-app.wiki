@@ -91,12 +91,14 @@ git commit -m "feat(login): 로그인 UI 작업 (#13)"
 git push origin yujun/feat/13
 ```
 
+> 기능 브랜치에 반영된 최신 작업 내용을 서브 브랜치에 적용하여 충돌을 사전에 방지
+
 ### 4️⃣ 기능 브랜치로 PR 전 최신화
 
 ```bash
 git fetch origin
 git checkout feat/12/작업명
-git pull --rebase origin develop
+git pull --rebase origin feat/12/작업명
 git push origin feat/12/작업명
 ```
 
